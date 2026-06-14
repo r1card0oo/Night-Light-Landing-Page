@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Verdana;
+}
+h1, h2, p, a {
+  text-transform: capitalize;
+  margin: 0;
+}
+section, div {
+  display: flow-root;
+}
+.info {
+  background-color: #222222;
+  display: block;
+  color: white;
+  padding: 25px;
+  font-size: 10px;
+}
+nav {
+  background-color: rgba(156,156,156 , 0.6);
+  display: block;
+  color: black;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0px;
+  * {
+    display: inline-block;
+  }
+}
+.title {
+  font-weight: bold;
+}
+.links {
+  float: right;
+  margin-right: 20px;
+  a {
+    font-weight: bold;
+    color: black;
+    margin-left: 10px;
+    text-decoration: none;
+  }
+}
+.body {
+  background-color: white;
+}
+.head {
+  background-image: url('background-head.jpg');
+  background-size: cover;
+  margin: 0px auto;
+  padding: 50px;
+}
+.head h1 {
+  text-align: center;
+  display: block;
+  margin: 50px;
+  font-size: 40px;
+  padding: 0px 0;
+}
+.head p {
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+  color: white;
+  margin: 50px;
+}
+.head button {
+  padding: 12px 20px;
+  width: 120px;
+  font-weight: bold;
+  font-size: 15px;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+  background: black;
+  color: white;
+}
+.content {
+  padding: 80px;
+  margin: 0px auto;
+  width: 900px;
+}
+.end {
+  /* background: red; */
+  width: 360px;
+  padding: 40px;
+  display: inline-block;
+  margin: 0 0;
+  color: #333;
+}
+.front {
+  border-right: 2px solid #999;
+}
+.end li {
+  padding: 10px 0;
+}
+.end li div {
+  background-color: #ccc;
+  width: 80%;
+  height: 16px;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 0;
+}
+.span {
+  width: 10%;
+  height: 30px;
+  border-radius: 8px;
+  margin: 10px;
+  display: inline-block;
+}
+.lang {
+  display: block;
+  margin-bottom: 15px;
+}
+.html {
+  display: block;
+  width: 25px;
+  height: 100px;
+  background-color: red;
+}
+.opnion {
+  background-color: #ccc;
+  padding: 20px 80px;
+  * {
+    display: block;
+    margin: 20px 0
+  }
+}
+label {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+label[for="email"] {
+  margin-top: 20px;
+}
+.opnion input[type="text"], .opnion input[type="email"] {
+  width: 400px;
+  padding: 10px;
+  font-size: 15px;
+  outline: none;
+  border: none;
+  border-radius: 8px;
+  background-color: #fff;
+}
+.opnion input[type="email"] {
+  margin-bottom: 10px;
+}
+textarea {
+  display: block;
+  min-width: 400px;
+  width: 90%;
+  min-height: 400px;
+  border-radius: 8px;
+  padding: 10px;
+}
+footer {
+  background-color: black;
+  color: white;
+  padding: 40px;
+  padding-bottom: 20px;
+  text-align: center;
+}
+.links-contact {
+  margin: 20px 0;
+  img {
+    width: 20px;
+  }
+  a {
+    display: inline-block;
+    margin: 20px 10px;
+  }
+}
